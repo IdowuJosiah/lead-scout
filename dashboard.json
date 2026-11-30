@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-11-30T17:23:40.430Z",
+ "generated_at": "2026-11-30T21:14:49.848Z",
  "region": {
   "city": "Lagos",
   "country": "Nigeria",
@@ -30,7 +30,7 @@
    },
    "allowed_to_email": true,
    "keywords": null,
-   "last_scouted_at": "2026-11-23T16:26:49.183Z",
+   "last_scouted_at": "2026-11-30T17:23:33.046Z",
    "leads": 318
   },
   {
@@ -51,7 +51,7 @@
    "keywords": [
     "fashion"
    ],
-   "last_scouted_at": "2026-11-23T16:26:55.973Z",
+   "last_scouted_at": "2026-11-30T17:23:40.311Z",
    "leads": 7
   }
  ],
@@ -166,8 +166,8 @@
    ]
   },
   "tick": {
-   "started_at": "2026-11-27T18:05:36.375Z",
-   "finished_at": "2026-11-27T18:05:37.761Z",
+   "started_at": "2026-11-30T21:14:48.570Z",
+   "finished_at": "2026-11-30T21:14:49.797Z",
    "steps": [
     {
      "step": "actions",
