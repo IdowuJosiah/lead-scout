@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-11-27T18:05:37.829Z",
+ "generated_at": "2026-11-30T17:23:40.430Z",
  "region": {
   "city": "Lagos",
   "country": "Nigeria",
@@ -31,7 +31,7 @@
    "allowed_to_email": true,
    "keywords": null,
    "last_scouted_at": "2026-11-23T16:26:49.183Z",
-   "leads": 303
+   "leads": 318
   },
   {
    "id": 2,
@@ -70,9 +70,9 @@
   "zerobounce_calls_per_month": 100
  },
  "stats": {
-  "leads": 578,
-  "noWebsite": 242,
-  "audited": 323,
+  "leads": 607,
+  "noWebsite": 253,
+  "audited": 327,
   "failedAudits": 0,
   "failures": 103,
   "emailQueue": 13,
@@ -80,7 +80,7 @@
   "emails_sent": 0,
   "emails_waiting_approval": 0,
   "emails_approved": 0,
-  "chats_to_send": 41,
+  "chats_to_send": 54,
   "replies": 0,
   "opt_outs": 0,
   "bounces": 0
@@ -92,7 +92,7 @@
    "used": 39,
    "limit": 50
   },
-  "google_place_details": 127,
+  "google_place_details": 187,
   "zerobounce": {
    "used": 1,
    "limit": 100
@@ -100,8 +100,8 @@
  },
  "runs": {
   "weekly": {
-   "started_at": "2026-11-23T16:26:37.779Z",
-   "finished_at": "2026-11-23T16:26:56.171Z",
+   "started_at": "2026-11-30T17:23:22.320Z",
+   "finished_at": "2026-11-30T17:23:40.391Z",
    "steps": [
     {
      "step": "actions",
@@ -121,12 +121,12 @@
     {
      "step": "discover Lagos",
      "ok": true,
-     "detail": "345 found, 12 new, 0 failure(s)"
+     "detail": "350 found, 29 new, 0 failure(s)"
     },
     {
      "step": "audit Lagos",
      "ok": true,
-     "detail": "2 audited {\"messaging_link\":2}"
+     "detail": "4 audited {\"social_profile\":2,\"messaging_link\":1,\"robots_disallowed\":1}"
     },
     {
      "step": "contacts Lagos",
@@ -136,12 +136,12 @@
     {
      "step": "activity Lagos",
      "ok": true,
-     "detail": "60 checked: 16 active, 44 inactive (skipped), 0 not confirmed"
+     "detail": "60 checked: 13 active, 47 inactive (skipped), 0 not confirmed"
     },
     {
      "step": "discover ireland",
      "ok": true,
-     "detail": "38 found, 2 new, 0 failure(s)"
+     "detail": "37 found, 0 new, 0 failure(s)"
     },
     {
      "step": "audit ireland",
@@ -156,12 +156,12 @@
     {
      "step": "activity ireland",
      "ok": true,
-     "detail": "1 checked: 0 active, 1 inactive (skipped), 0 not confirmed"
+     "detail": "0 checked: 0 active, 0 inactive (skipped), 0 not confirmed"
     },
     {
      "step": "draft",
      "ok": true,
-     "detail": "0 email(s), 6 WhatsApp, 0 profile DM(s), 0 phone, 15 outdated draft(s) withdrawn"
+     "detail": "0 email(s), 13 WhatsApp, 0 profile DM(s), 0 phone"
     }
    ]
   },
@@ -486,7 +486,7 @@
    "name": "AMINU GOLD 001",
    "category": "jewelry",
    "score": 100,
-   "reviews": 34,
+   "reviews": 35,
    "website": null,
    "website_class": "none",
    "phone": "+234 907 723 8821",
@@ -496,7 +496,7 @@
    "issues": [
     "no_website"
    ],
-   "evidence": "No website listed by google_places; Google: 4.9 stars from 34 reviews; activity: active (latest Google review 4 Nov 2026)",
+   "evidence": "No website listed by google_places; Google: 4.9 stars from 35 reviews; activity: active (latest Google review 4 Nov 2026)",
    "status": "draft",
    "error": null,
    "created_at": "2026-11-10T21:23:01.987Z",
@@ -546,7 +546,7 @@
    "name": "Jbw home of luxury perfumes / Best Perfume Seller in Lagos, Nigeria",
    "category": "perfume",
    "score": 100,
-   "reviews": 32,
+   "reviews": 33,
    "website": null,
    "website_class": "none",
    "phone": "+234 803 384 5019",
@@ -556,7 +556,7 @@
    "issues": [
     "no_website"
    ],
-   "evidence": "No website listed by google_places; Google: 4.8 stars from 32 reviews; activity: active (latest Google review 10 Nov 2026)",
+   "evidence": "No website listed by google_places; Google: 4.8 stars from 33 reviews; activity: active (latest Google review 10 Nov 2026)",
    "status": "draft",
    "error": null,
    "created_at": "2026-11-10T21:23:01.986Z",
@@ -696,7 +696,7 @@
    "name": "Talhat Jewellery Gold Buying, Selling & Watches",
    "category": "jewelry",
    "score": 100,
-   "reviews": 23,
+   "reviews": 25,
    "website": null,
    "website_class": "none",
    "phone": "+234 708 855 5868",
@@ -706,7 +706,7 @@
    "issues": [
     "no_website"
    ],
-   "evidence": "No website listed by google_places; Google: 4.7 stars from 23 reviews; activity: active (latest Google review 29 Oct 2026)",
+   "evidence": "No website listed by google_places; Google: 4.7 stars from 25 reviews; activity: active (latest Google review 29 Oct 2026)",
    "status": "draft",
    "error": null,
    "created_at": "2026-11-19T23:48:02.679Z",
@@ -928,36 +928,6 @@
    "activity_note": "latest Google review 28 Oct 2026"
   },
   {
-   "id": 81,
-   "lead_id": 367,
-   "region_id": 1,
-   "region": "Lagos",
-   "channel": "whatsapp",
-   "name": "Absolute fragrance",
-   "category": "perfume",
-   "score": 100,
-   "reviews": 17,
-   "website": null,
-   "website_class": "none",
-   "phone": "+234 810 159 2510",
-   "recipient": "https://wa.me/2348101592510",
-   "subject": null,
-   "body": "Hi Absolute fragrance team 👋\n\nMy name is Josiah Idowu, I'm a web developer. Your Google listing doesn't link to a website yet.\n\nI help brands like yours sell online with their own website, where customers can order and pay directly.\n\nCan I send you a short example of what it could look like?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
-   "issues": [
-    "no_website"
-   ],
-   "evidence": "No website listed by google_places; Google: 5 stars from 17 reviews; activity: active (latest Google review 19 Oct 2026)",
-   "status": "draft",
-   "error": null,
-   "created_at": "2026-11-19T23:48:02.681Z",
-   "sent_at": null,
-   "verification_status": null,
-   "risk_flag": null,
-   "replied": false,
-   "activity": "active",
-   "activity_note": "latest Google review 19 Oct 2026"
-  },
-  {
    "id": 30,
    "lead_id": 232,
    "region_id": 1,
@@ -986,6 +956,36 @@
    "replied": false,
    "activity": "active",
    "activity_note": "latest Google review 16 Jun 2026"
+  },
+  {
+   "id": 81,
+   "lead_id": 367,
+   "region_id": 1,
+   "region": "Lagos",
+   "channel": "whatsapp",
+   "name": "Absolute fragrance",
+   "category": "perfume",
+   "score": 100,
+   "reviews": 15,
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 810 159 2510",
+   "recipient": "https://wa.me/2348101592510",
+   "subject": null,
+   "body": "Hi Absolute fragrance team 👋\n\nMy name is Josiah Idowu, I'm a web developer. Your Google listing doesn't link to a website yet.\n\nI help brands like yours sell online with their own website, where customers can order and pay directly.\n\nCan I send you a short example of what it could look like?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 5 stars from 15 reviews; activity: active (latest Google review 19 Oct 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-11-19T23:48:02.681Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 19 Oct 2026"
   },
   {
    "id": 104,
@@ -1046,6 +1046,36 @@
    "replied": false,
    "activity": "active",
    "activity_note": "latest Google review 30 Sept 2026"
+  },
+  {
+   "id": 111,
+   "lead_id": 602,
+   "region_id": 1,
+   "region": "Lagos",
+   "channel": "whatsapp",
+   "name": "Omas luxe hairlab",
+   "category": "hair extensions",
+   "score": 100,
+   "reviews": 14,
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 706 792 5329",
+   "recipient": "https://wa.me/2347067925329",
+   "subject": null,
+   "body": "Hi Omas luxe hairlab team 👋\n\nMy name is Josiah Idowu, I'm a web developer. Your Google listing doesn't link to a website yet.\n\nI build simple online stores so customers can order and pay (card or transfer) directly, without long back-and-forth chats.\n\nCan I send you a short example of what it could look like?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 5 stars from 14 reviews; activity: active (latest Google review 12 Nov 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-11-30T17:23:40.385Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 12 Nov 2026"
   },
   {
    "id": 86,
@@ -1468,6 +1498,36 @@
    "activity_note": "latest Google review 4 Nov 2026"
   },
   {
+   "id": 112,
+   "lead_id": 606,
+   "region_id": 1,
+   "region": "Lagos",
+   "channel": "whatsapp",
+   "name": "Manni bags",
+   "category": "bags",
+   "score": 100,
+   "reviews": 7,
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 916 216 8129",
+   "recipient": "https://wa.me/2349162168129",
+   "subject": null,
+   "body": "Hello Manni bags 👋\n\nMy name is Josiah Idowu, I'm a web developer. I couldn't find a website for Manni bags on your Google listing.\n\nI build simple online stores so customers can order and pay (card or transfer) directly, without long back-and-forth chats.\n\nCan I send you a short example of what it could look like?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 4.9 stars from 7 reviews; activity: active (latest Google review 25 Nov 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-11-30T17:23:40.386Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 25 Nov 2026"
+  },
+  {
    "id": 91,
    "lead_id": 295,
    "region_id": 1,
@@ -1498,6 +1558,306 @@
    "activity_note": "latest Google review 3 Jun 2026"
   },
   {
+   "id": 113,
+   "lead_id": 35,
+   "region_id": 1,
+   "region": "Lagos",
+   "channel": "whatsapp",
+   "name": "LA VIGA FASHION | Female Fashion Designer (Bespoke • Asoebi • Luxury Wear)",
+   "category": "fashion",
+   "score": 100,
+   "reviews": 6,
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 907 205 2144",
+   "recipient": "https://wa.me/2349072052144",
+   "subject": null,
+   "body": "Hi LA VIGA FASHION | Female Fashion Designer (Bespoke • Asoebi • Luxury Wear) team 👋\n\nMy name is Josiah Idowu, I'm a web developer. Your Google listing doesn't link to a website yet.\n\nI help brands like yours sell online with their own website, where customers can order and pay directly.\n\nWould you be open to a quick chat about it?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 5 stars from 6 reviews; activity: active (latest Google review 7 Aug 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-11-30T17:23:40.387Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 7 Aug 2026"
+  },
+  {
+   "id": 114,
+   "lead_id": 540,
+   "region_id": 1,
+   "region": "Lagos",
+   "channel": "whatsapp",
+   "name": "Meemee's clothings and accessories",
+   "category": "bags",
+   "score": 100,
+   "reviews": 5,
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 802 277 6616",
+   "recipient": "https://wa.me/2348022776616",
+   "subject": null,
+   "body": "Hello Meemee's clothings and accessories 👋\n\nMy name is Josiah Idowu, I'm a web developer. Your Google listing doesn't link to a website yet.\n\nI help brands like yours sell online with their own website, where customers can order and pay directly.\n\nCan I send you a short example of what it could look like?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 5 stars from 5 reviews; activity: active (latest Google review 26 Oct 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-11-30T17:23:40.387Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 26 Oct 2026"
+  },
+  {
+   "id": 115,
+   "lead_id": 158,
+   "region_id": 1,
+   "region": "Lagos",
+   "channel": "whatsapp",
+   "name": "Online Luxury Jewelries and accessories from A.R.A accessories",
+   "category": "jewelry",
+   "score": 100,
+   "reviews": 5,
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 810 399 7932",
+   "recipient": "https://wa.me/2348103997932",
+   "subject": null,
+   "body": "Hi Online Luxury Jewelries and accessories from A.R.A accessories team 👋\n\nMy name is Josiah Idowu, I'm a web developer. Your Google listing doesn't link to a website yet.\n\nI build simple online stores so customers can order and pay (card or transfer) directly, without long back-and-forth chats.\n\nWould you be open to a quick chat about it?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 4.8 stars from 5 reviews; activity: active (latest Google review 10 Sept 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-11-30T17:23:40.387Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 10 Sept 2026"
+  },
+  {
+   "id": 116,
+   "lead_id": 553,
+   "region_id": 1,
+   "region": "Lagos",
+   "channel": "whatsapp",
+   "name": "Auwal Gold Jewelry",
+   "category": "jewelry",
+   "score": 100,
+   "reviews": 4,
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 802 650 5737",
+   "recipient": "https://wa.me/2348026505737",
+   "subject": null,
+   "body": "Hello Auwal Gold Jewelry 👋\n\nMy name is Josiah Idowu, I'm a web developer. I couldn't find a website for Auwal Gold Jewelry on your Google listing.\n\nI help brands like yours sell online with their own website, where customers can order and pay directly.\n\nCan I send you a short example of what it could look like?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 3.8 stars from 4 reviews; activity: active (latest Google review 10 Jul 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-11-30T17:23:40.388Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 10 Jul 2026"
+  },
+  {
+   "id": 117,
+   "lead_id": 554,
+   "region_id": 1,
+   "region": "Lagos",
+   "channel": "whatsapp",
+   "name": "Tao-Tao jewelry",
+   "category": "jewelry",
+   "score": 100,
+   "reviews": 4,
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 816 503 0936",
+   "recipient": "https://wa.me/2348165030936",
+   "subject": null,
+   "body": "Hello Tao-Tao jewelry 👋\n\nMy name is Josiah Idowu, I'm a web developer. Your Google listing doesn't link to a website yet.\n\nI help brands like yours sell online with their own website, where customers can order and pay directly.\n\nCan I send you a short example of what it could look like?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews; activity: active (latest Google review 7 Jun 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-11-30T17:23:40.388Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 7 Jun 2026"
+  },
+  {
+   "id": 118,
+   "lead_id": 298,
+   "region_id": 1,
+   "region": "Lagos",
+   "channel": "whatsapp",
+   "name": "VickysLuxuryBags",
+   "category": "bags",
+   "score": 100,
+   "reviews": 4,
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 901 765 3093",
+   "recipient": "https://wa.me/2349017653093",
+   "subject": null,
+   "body": "Hi VickysLuxuryBags team 👋\n\nMy name is Josiah Idowu, I'm a web developer. I couldn't find a website for VickysLuxuryBags on your Google listing.\n\nI build simple online stores so customers can order and pay (card or transfer) directly, without long back-and-forth chats.\n\nCan I send you a short example of what it could look like?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews; activity: active (latest Google review 15 Jul 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-11-30T17:23:40.388Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 15 Jul 2026"
+  },
+  {
+   "id": 119,
+   "lead_id": 432,
+   "region_id": 1,
+   "region": "Lagos",
+   "channel": "whatsapp",
+   "name": "A.M.A ,GOLDEN STORE IN LAGOS",
+   "category": "jewelry",
+   "score": 100,
+   "reviews": 3,
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 703 744 6209",
+   "recipient": "https://wa.me/2347037446209",
+   "subject": null,
+   "body": "Hello A.M.A ,GOLDEN STORE IN LAGOS 👋\n\nMy name is Josiah Idowu, I'm a web developer. Your Google listing doesn't link to a website yet.\n\nI build simple online stores so customers can order and pay (card or transfer) directly, without long back-and-forth chats.\n\nWould you be open to a quick chat about it?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 5 stars from 3 reviews; activity: active (latest Google review 11 Nov 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-11-30T17:23:40.389Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 11 Nov 2026"
+  },
+  {
+   "id": 120,
+   "lead_id": 55,
+   "region_id": 1,
+   "region": "Lagos",
+   "channel": "whatsapp",
+   "name": "Ireeti the brand [ Nigeria fashion brand]",
+   "category": "fashion",
+   "score": 100,
+   "reviews": 3,
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 707 106 4919",
+   "recipient": "https://wa.me/2347071064919",
+   "subject": null,
+   "body": "Hi Ireeti the brand [ Nigeria fashion brand] team 👋\n\nMy name is Josiah Idowu, I'm a web developer. I couldn't find a website for Ireeti the brand [ Nigeria fashion brand] on your Google listing.\n\nI build simple online stores so customers can order and pay (card or transfer) directly, without long back-and-forth chats.\n\nCan I send you a short example of what it could look like?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 5 stars from 3 reviews; activity: active (latest Google review 29 Oct 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-11-30T17:23:40.389Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 29 Oct 2026"
+  },
+  {
+   "id": 121,
+   "lead_id": 512,
+   "region_id": 1,
+   "region": "Lagos",
+   "channel": "whatsapp",
+   "name": "Luxury Jewelry & Fragrance",
+   "category": "jewelry",
+   "score": 100,
+   "reviews": 3,
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 707 710 4723",
+   "recipient": "https://wa.me/2347077104723",
+   "subject": null,
+   "body": "Hi Luxury Jewelry & Fragrance team 👋\n\nMy name is Josiah Idowu, I'm a web developer. I couldn't find a website for Luxury Jewelry & Fragrance on your Google listing.\n\nI build simple online stores so customers can order and pay (card or transfer) directly, without long back-and-forth chats.\n\nCan I send you a short example of what it could look like?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 5 stars from 3 reviews; activity: active (latest Google review 21 Jul 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-11-30T17:23:40.390Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 21 Jul 2026"
+  },
+  {
+   "id": 122,
+   "lead_id": 338,
+   "region_id": 1,
+   "region": "Lagos",
+   "channel": "whatsapp",
+   "name": "RIGHT TOUCH CLOTHING | BEST FASHION DESIGN SCHOOL IN OJODU, BERGER LAGOS",
+   "category": "fashion",
+   "score": 100,
+   "reviews": 3,
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 816 439 6911",
+   "recipient": "https://wa.me/2348164396911",
+   "subject": null,
+   "body": "Hi RIGHT TOUCH CLOTHING | BEST FASHION DESIGN SCHOOL IN OJODU, BERGER LAGOS team 👋\n\nMy name is Josiah Idowu, I'm a web developer. I couldn't find a website for RIGHT TOUCH CLOTHING | BEST FASHION DESIGN SCHOOL IN OJODU, BERGER LAGOS on your Google listing.\n\nI build simple online stores so customers can order and pay (card or transfer) directly, without long back-and-forth chats.\n\nWould you be open to a quick chat about it?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 4.3 stars from 3 reviews; activity: active (latest Google review 2 Nov 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-11-30T17:23:40.390Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 2 Nov 2026"
+  },
+  {
    "id": 54,
    "lead_id": 385,
    "region_id": 2,
@@ -1526,6 +1886,36 @@
    "replied": false,
    "activity": "active",
    "activity_note": "latest Google review 29 Sept 2026"
+  },
+  {
+   "id": 123,
+   "lead_id": 115,
+   "region_id": 1,
+   "region": "Lagos",
+   "channel": "whatsapp",
+   "name": "ZEEMAH JEWELRIES",
+   "category": "jewelry",
+   "score": 100,
+   "reviews": 2,
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 802 734 7632",
+   "recipient": "https://wa.me/2348027347632",
+   "subject": null,
+   "body": "Hello ZEEMAH JEWELRIES 👋\n\nMy name is Josiah Idowu, I'm a web developer. Your Google listing doesn't link to a website yet.\n\nI build simple online stores so customers can order and pay (card or transfer) directly, without long back-and-forth chats.\n\nWould you be open to a quick chat about it?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 5 stars from 2 reviews; activity: active (latest Google review 25 Sept 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-11-30T17:23:40.390Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 25 Sept 2026"
   },
   {
    "id": 58,
@@ -1949,6 +2339,52 @@
    "source": "google_places"
   },
   {
+   "id": 581,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "Royal Apparels a professional fashion designer company",
+   "category": "fashion",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 813 168 5894",
+   "rating": 4.8,
+   "reviews": 37,
+   "evidence": "No website listed by google_places; Google: 4.8 stars from 37 reviews; activity: inactive (latest Google review 13 Jul 2023, over 6 months ago)",
+   "outreach": [],
+   "replied": false,
+   "activity": "inactive",
+   "activity_note": "latest Google review 13 Jul 2023, over 6 months ago",
+   "source": "google_places"
+  },
+  {
+   "id": 147,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "AMINU GOLD 001",
+   "category": "jewelry",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 907 723 8821",
+   "rating": 4.9,
+   "reviews": 35,
+   "evidence": "No website listed by google_places; Google: 4.9 stars from 35 reviews; activity: active (latest Google review 4 Nov 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 4 Nov 2026",
+   "source": "google_places"
+  },
+  {
    "id": 256,
    "region_id": 1,
    "region": "Lagos",
@@ -1966,32 +2402,6 @@
    "replied": false,
    "activity": "inactive",
    "activity_note": "latest Google review 21 Aug 2022, over 6 months ago",
-   "source": "google_places"
-  },
-  {
-   "id": 147,
-   "region_id": 1,
-   "region": "Lagos",
-   "name": "AMINU GOLD 001",
-   "category": "jewelry",
-   "score": 100,
-   "priority": "high",
-   "website": null,
-   "website_class": "none",
-   "phone": "+234 907 723 8821",
-   "rating": 4.9,
-   "reviews": 34,
-   "evidence": "No website listed by google_places; Google: 4.9 stars from 34 reviews; activity: active (latest Google review 4 Nov 2026)",
-   "outreach": [
-    {
-     "channel": "whatsapp",
-     "status": "draft",
-     "sent_at": null
-    }
-   ],
-   "replied": false,
-   "activity": "active",
-   "activity_note": "latest Google review 4 Nov 2026",
    "source": "google_places"
   },
   {
@@ -2021,6 +2431,32 @@
    "source": "google_places"
   },
   {
+   "id": 191,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "Jbw home of luxury perfumes / Best Perfume Seller in Lagos, Nigeria",
+   "category": "perfume",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 803 384 5019",
+   "rating": 4.8,
+   "reviews": 33,
+   "evidence": "No website listed by google_places; Google: 4.8 stars from 33 reviews; activity: active (latest Google review 10 Nov 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 10 Nov 2026",
+   "source": "google_places"
+  },
+  {
    "id": 224,
    "region_id": 1,
    "region": "Lagos",
@@ -2041,29 +2477,23 @@
    "source": "google_places"
   },
   {
-   "id": 191,
+   "id": 594,
    "region_id": 1,
    "region": "Lagos",
-   "name": "Jbw home of luxury perfumes / Best Perfume Seller in Lagos, Nigeria",
+   "name": "Perfume Oils, Scents by ScentsbyMajesty",
    "category": "perfume",
    "score": 100,
    "priority": "high",
    "website": null,
    "website_class": "none",
-   "phone": "+234 803 384 5019",
+   "phone": "+234 808 426 2606",
    "rating": 4.8,
    "reviews": 32,
-   "evidence": "No website listed by google_places; Google: 4.8 stars from 32 reviews; activity: active (latest Google review 10 Nov 2026)",
-   "outreach": [
-    {
-     "channel": "whatsapp",
-     "status": "draft",
-     "sent_at": null
-    }
-   ],
+   "evidence": "No website listed by google_places; Google: 4.8 stars from 32 reviews; activity: inactive (latest Google review 19 Mar 2022, over 6 months ago)",
+   "outreach": [],
    "replied": false,
-   "activity": "active",
-   "activity_note": "latest Google review 10 Nov 2026",
+   "activity": "inactive",
+   "activity_note": "latest Google review 19 Mar 2022, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -2251,6 +2681,32 @@
    "source": "google_places"
   },
   {
+   "id": 361,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "Talhat Jewellery Gold Buying, Selling & Watches",
+   "category": "jewelry",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 708 855 5868",
+   "rating": 4.7,
+   "reviews": 25,
+   "evidence": "No website listed by google_places; Google: 4.7 stars from 25 reviews; activity: active (latest Google review 29 Oct 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 29 Oct 2026",
+   "source": "google_places"
+  },
+  {
    "id": 443,
    "region_id": 1,
    "region": "Lagos",
@@ -2331,29 +2787,23 @@
    "source": "google_places"
   },
   {
-   "id": 361,
+   "id": 605,
    "region_id": 1,
    "region": "Lagos",
-   "name": "Talhat Jewellery Gold Buying, Selling & Watches",
-   "category": "jewelry",
+   "name": "Eden Luxury signature Academy",
+   "category": "bags",
    "score": 100,
    "priority": "high",
    "website": null,
    "website_class": "none",
-   "phone": "+234 708 855 5868",
-   "rating": 4.7,
+   "phone": null,
+   "rating": 5,
    "reviews": 23,
-   "evidence": "No website listed by google_places; Google: 4.7 stars from 23 reviews; activity: active (latest Google review 29 Oct 2026)",
-   "outreach": [
-    {
-     "channel": "whatsapp",
-     "status": "draft",
-     "sent_at": null
-    }
-   ],
+   "evidence": "No website listed by google_places; Google: 5 stars from 23 reviews; activity: inactive (latest Google review 6 Mar 2025, over 6 months ago)",
+   "outreach": [],
    "replied": false,
-   "activity": "active",
-   "activity_note": "latest Google review 29 Oct 2026",
+   "activity": "inactive",
+   "activity_note": "latest Google review 6 Mar 2025, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -2440,6 +2890,26 @@
    "replied": false,
    "activity": "inactive",
    "activity_note": "latest Google review 15 May 2025, over 6 months ago",
+   "source": "google_places"
+  },
+  {
+   "id": 596,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "Mavics fragrance and perfumes",
+   "category": "perfume",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 809 241 0758",
+   "rating": 5,
+   "reviews": 22,
+   "evidence": "No website listed by google_places; Google: 5 stars from 22 reviews; activity: inactive (latest Google review 17 Sept 2023, over 6 months ago)",
+   "outreach": [],
+   "replied": false,
+   "activity": "inactive",
+   "activity_note": "latest Google review 17 Sept 2023, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -2641,6 +3111,26 @@
    "source": "google_places"
   },
   {
+   "id": 588,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "Michael Beauty Care | Oriflame Cosmetics Store in Abule Egba",
+   "category": "skincare",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 909 119 6378",
+   "rating": 5,
+   "reviews": 19,
+   "evidence": "No website listed by google_places; Google: 5 stars from 19 reviews; activity: inactive (latest Google review 8 Jun 2024, over 6 months ago)",
+   "outreach": [],
+   "replied": false,
+   "activity": "inactive",
+   "activity_note": "latest Google review 8 Jun 2024, over 6 months ago",
+   "source": "google_places"
+  },
+  {
    "id": 368,
    "region_id": 1,
    "region": "Lagos",
@@ -2756,32 +3246,6 @@
    "replied": false,
    "activity": "inactive",
    "activity_note": "latest Google review 7 Oct 2023, over 6 months ago",
-   "source": "google_places"
-  },
-  {
-   "id": 367,
-   "region_id": 1,
-   "region": "Lagos",
-   "name": "Absolute fragrance",
-   "category": "perfume",
-   "score": 100,
-   "priority": "high",
-   "website": null,
-   "website_class": "none",
-   "phone": "+234 810 159 2510",
-   "rating": 5,
-   "reviews": 17,
-   "evidence": "No website listed by google_places; Google: 5 stars from 17 reviews; activity: active (latest Google review 19 Oct 2026)",
-   "outreach": [
-    {
-     "channel": "whatsapp",
-     "status": "draft",
-     "sent_at": null
-    }
-   ],
-   "replied": false,
-   "activity": "active",
-   "activity_note": "latest Google review 19 Oct 2026",
    "source": "google_places"
   },
   {
@@ -2911,6 +3375,32 @@
    "source": "google_places"
   },
   {
+   "id": 367,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "Absolute fragrance",
+   "category": "perfume",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 810 159 2510",
+   "rating": 5,
+   "reviews": 15,
+   "evidence": "No website listed by google_places; Google: 5 stars from 15 reviews; activity: active (latest Google review 19 Oct 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 19 Oct 2026",
+   "source": "google_places"
+  },
+  {
    "id": 507,
    "region_id": 1,
    "region": "Lagos",
@@ -2960,6 +3450,32 @@
    "replied": false,
    "activity": "active",
    "activity_note": "latest Google review 30 Sept 2026",
+   "source": "google_places"
+  },
+  {
+   "id": 602,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "Omas luxe hairlab",
+   "category": "hair extensions",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 706 792 5329",
+   "rating": 5,
+   "reviews": 14,
+   "evidence": "No website listed by google_places; Google: 5 stars from 14 reviews; activity: active (latest Google review 12 Nov 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 12 Nov 2026",
    "source": "google_places"
   },
   {
@@ -4187,6 +4703,32 @@
    "source": "google_places"
   },
   {
+   "id": 606,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "Manni bags",
+   "category": "bags",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 916 216 8129",
+   "rating": 4.9,
+   "reviews": 7,
+   "evidence": "No website listed by google_places; Google: 4.9 stars from 7 reviews; activity: active (latest Google review 25 Nov 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 25 Nov 2026",
+   "source": "google_places"
+  },
+  {
    "id": 190,
    "region_id": 1,
    "region": "Lagos",
@@ -4285,11 +4827,11 @@
    "phone": "+234 810 866 9783",
    "rating": 4.2,
    "reviews": 6,
-   "evidence": "No website listed by google_places; Google: 4.2 stars from 6 reviews",
+   "evidence": "No website listed by google_places; Google: 4.2 stars from 6 reviews; activity: inactive (latest Google review 31 Jan 2026, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 31 Jan 2026, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4305,11 +4847,11 @@
    "phone": "+234 806 353 1331",
    "rating": 4,
    "reviews": 6,
-   "evidence": "No website listed by google_places; Google: 4 stars from 6 reviews",
+   "evidence": "No website listed by google_places; Google: 4 stars from 6 reviews; activity: inactive (latest Google review 18 Nov 2021, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 18 Nov 2021, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4325,11 +4867,11 @@
    "phone": "+234 813 414 6329",
    "rating": 5,
    "reviews": 6,
-   "evidence": "No website listed by google_places; Google: 5 stars from 6 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 6 reviews; activity: inactive (latest Google review 20 Apr 2021, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 20 Apr 2021, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4345,11 +4887,17 @@
    "phone": "+234 907 205 2144",
    "rating": 5,
    "reviews": 6,
-   "evidence": "No website listed by google_places; Google: 5 stars from 6 reviews",
-   "outreach": [],
+   "evidence": "No website listed by google_places; Google: 5 stars from 6 reviews; activity: active (latest Google review 7 Aug 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "active",
+   "activity_note": "latest Google review 7 Aug 2026",
    "source": "google_places"
   },
   {
@@ -4365,11 +4913,11 @@
    "phone": "+234 703 196 7871",
    "rating": 5,
    "reviews": 6,
-   "evidence": "No website listed by google_places; Google: 5 stars from 6 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 6 reviews; activity: inactive (latest Google review 29 Sept 2021, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 29 Sept 2021, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4385,11 +4933,11 @@
    "phone": "+1 519-865-5335",
    "rating": 5,
    "reviews": 6,
-   "evidence": "No website listed by google_places; Google: 5 stars from 6 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 6 reviews; activity: inactive (latest Google review 12 Jul 2021, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 12 Jul 2021, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4405,11 +4953,11 @@
    "phone": "+234 706 321 8707",
    "rating": 4.7,
    "reviews": 6,
-   "evidence": "No website listed by google_places; Google: 4.7 stars from 6 reviews",
+   "evidence": "No website listed by google_places; Google: 4.7 stars from 6 reviews; activity: inactive (latest Google review 29 Apr 2026, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 29 Apr 2026, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4425,11 +4973,11 @@
    "phone": "+234 818 855 4513",
    "rating": 4.8,
    "reviews": 6,
-   "evidence": "No website listed by google_places; Google: 4.8 stars from 6 reviews",
+   "evidence": "No website listed by google_places; Google: 4.8 stars from 6 reviews; activity: inactive (latest Google review 20 Feb 2025, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 20 Feb 2025, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4445,11 +4993,11 @@
    "phone": "+234 808 724 3047",
    "rating": 5,
    "reviews": 6,
-   "evidence": "No website listed by google_places; Google: 5 stars from 6 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 6 reviews; activity: inactive (latest Google review 6 Jun 2022, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 6 Jun 2022, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4465,11 +5013,11 @@
    "phone": "+234 906 028 8842",
    "rating": 4.8,
    "reviews": 6,
-   "evidence": "No website listed by google_places; Google: 4.8 stars from 6 reviews",
+   "evidence": "No website listed by google_places; Google: 4.8 stars from 6 reviews; activity: inactive (latest Google review 5 May 2026, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 5 May 2026, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4485,11 +5033,11 @@
    "phone": "+234 818 019 8029",
    "rating": 5,
    "reviews": 5,
-   "evidence": "No website listed by google_places; Google: 5 stars from 5 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 5 reviews; activity: inactive (latest Google review 4 Apr 2022, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 4 Apr 2022, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4505,11 +5053,11 @@
    "phone": "+234 703 653 5705",
    "rating": 4.6,
    "reviews": 5,
-   "evidence": "No website listed by google_places; Google: 4.6 stars from 5 reviews",
+   "evidence": "No website listed by google_places; Google: 4.6 stars from 5 reviews; activity: inactive (latest Google review 20 May 2023, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 20 May 2023, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4525,11 +5073,11 @@
    "phone": "+234 808 478 1127",
    "rating": 5,
    "reviews": 5,
-   "evidence": "No website listed by google_places; Google: 5 stars from 5 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 5 reviews; activity: inactive (latest Google review 6 Apr 2024, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 6 Apr 2024, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4545,11 +5093,11 @@
    "phone": "+234 814 957 7797",
    "rating": 3.2,
    "reviews": 5,
-   "evidence": "No website listed by google_places; Google: 3.2 stars from 5 reviews",
+   "evidence": "No website listed by google_places; Google: 3.2 stars from 5 reviews; activity: inactive (latest Google review 14 May 2026, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 14 May 2026, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4565,11 +5113,11 @@
    "phone": "+234 703 854 6728",
    "rating": 5,
    "reviews": 5,
-   "evidence": "No website listed by google_places; Google: 5 stars from 5 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 5 reviews; activity: inactive (latest Google review 29 May 2021, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 29 May 2021, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4585,11 +5133,11 @@
    "phone": "+234 703 059 8483",
    "rating": 5,
    "reviews": 5,
-   "evidence": "No website listed by google_places; Google: 5 stars from 5 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 5 reviews; activity: inactive (latest Google review 17 Dec 2020, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 17 Dec 2020, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4605,11 +5153,17 @@
    "phone": "+234 802 277 6616",
    "rating": 5,
    "reviews": 5,
-   "evidence": "No website listed by google_places; Google: 5 stars from 5 reviews",
-   "outreach": [],
+   "evidence": "No website listed by google_places; Google: 5 stars from 5 reviews; activity: active (latest Google review 26 Oct 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "active",
+   "activity_note": "latest Google review 26 Oct 2026",
    "source": "google_places"
   },
   {
@@ -4625,11 +5179,17 @@
    "phone": "+234 810 399 7932",
    "rating": 4.8,
    "reviews": 5,
-   "evidence": "No website listed by google_places; Google: 4.8 stars from 5 reviews",
-   "outreach": [],
+   "evidence": "No website listed by google_places; Google: 4.8 stars from 5 reviews; activity: active (latest Google review 10 Sept 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "active",
+   "activity_note": "latest Google review 10 Sept 2026",
    "source": "google_places"
   },
   {
@@ -4645,11 +5205,11 @@
    "phone": "+234 802 321 4073",
    "rating": 4.2,
    "reviews": 5,
-   "evidence": "No website listed by google_places; Google: 4.2 stars from 5 reviews",
+   "evidence": "No website listed by google_places; Google: 4.2 stars from 5 reviews; activity: inactive (latest Google review 23 May 2022, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 23 May 2022, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4665,11 +5225,11 @@
    "phone": "+234 811 145 8774",
    "rating": 5,
    "reviews": 5,
-   "evidence": "No website listed by google_places; Google: 5 stars from 5 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 5 reviews; activity: inactive (latest Google review 18 Feb 2025, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 18 Feb 2025, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4685,11 +5245,11 @@
    "phone": "+234 808 576 3034",
    "rating": 5,
    "reviews": 5,
-   "evidence": "No website listed by google_places; Google: 5 stars from 5 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 5 reviews; activity: inactive (latest Google review 24 Aug 2024, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 24 Aug 2024, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4705,11 +5265,17 @@
    "phone": "+234 802 650 5737",
    "rating": 3.8,
    "reviews": 4,
-   "evidence": "No website listed by google_places; Google: 3.8 stars from 4 reviews",
-   "outreach": [],
+   "evidence": "No website listed by google_places; Google: 3.8 stars from 4 reviews; activity: active (latest Google review 10 Jul 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "active",
+   "activity_note": "latest Google review 10 Jul 2026",
    "source": "google_places"
   },
   {
@@ -4725,11 +5291,31 @@
    "phone": "+234 703 353 1835",
    "rating": 5,
    "reviews": 4,
-   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews; activity: inactive (latest Google review 1 Nov 2024, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 1 Nov 2024, over 6 months ago",
+   "source": "google_places"
+  },
+  {
+   "id": 590,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "Customized jewellery boss CUSTOMJEWELLERYNG",
+   "category": "jewelry",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 915 821 8705",
+   "rating": 5,
+   "reviews": 4,
+   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews; activity: inactive (latest Google review 24 Jul 2022, over 6 months ago)",
+   "outreach": [],
+   "replied": false,
+   "activity": "inactive",
+   "activity_note": "latest Google review 24 Jul 2022, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4745,11 +5331,11 @@
    "phone": "+234 706 878 9710",
    "rating": 5,
    "reviews": 4,
-   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews; activity: inactive (latest Google review 17 May 2025, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 17 May 2025, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4765,11 +5351,11 @@
    "phone": "+234 802 583 3283",
    "rating": 5,
    "reviews": 4,
-   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews; activity: inactive (latest Google review 25 Nov 2022, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 25 Nov 2022, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4785,11 +5371,11 @@
    "phone": "+234 701 555 9181",
    "rating": 5,
    "reviews": 4,
-   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews; activity: inactive (latest Google review 14 Nov 2023, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 14 Nov 2023, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4805,11 +5391,11 @@
    "phone": "+234 810 984 7607",
    "rating": 4,
    "reviews": 4,
-   "evidence": "No website listed by google_places; Google: 4 stars from 4 reviews",
+   "evidence": "No website listed by google_places; Google: 4 stars from 4 reviews; activity: inactive (latest Google review 12 Mar 2026, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 12 Mar 2026, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4825,11 +5411,11 @@
    "phone": "+234 815 408 3408",
    "rating": 5,
    "reviews": 4,
-   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews; activity: inactive (latest Google review 7 May 2022, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 7 May 2022, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4845,11 +5431,11 @@
    "phone": "+234 816 457 9836",
    "rating": 5,
    "reviews": 4,
-   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews; activity: inactive (latest Google review 23 Apr 2026, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 23 Apr 2026, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4865,11 +5451,11 @@
    "phone": "+234 816 612 6767",
    "rating": 5,
    "reviews": 4,
-   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews; activity: inactive (latest Google review 4 Apr 2022, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 4 Apr 2022, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4885,11 +5471,11 @@
    "phone": "+234 904 574 5329",
    "rating": 4.8,
    "reviews": 4,
-   "evidence": "No website listed by google_places; Google: 4.8 stars from 4 reviews",
+   "evidence": "No website listed by google_places; Google: 4.8 stars from 4 reviews; activity: inactive (latest Google review 28 Feb 2022, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 28 Feb 2022, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4905,11 +5491,17 @@
    "phone": "+234 816 503 0936",
    "rating": 5,
    "reviews": 4,
-   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews",
-   "outreach": [],
+   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews; activity: active (latest Google review 7 Jun 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "active",
+   "activity_note": "latest Google review 7 Jun 2026",
    "source": "google_places"
   },
   {
@@ -4925,11 +5517,17 @@
    "phone": "+234 901 765 3093",
    "rating": 5,
    "reviews": 4,
-   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews",
-   "outreach": [],
+   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews; activity: active (latest Google review 15 Jul 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "active",
+   "activity_note": "latest Google review 15 Jul 2026",
    "source": "google_places"
   },
   {
@@ -4945,11 +5543,11 @@
    "phone": "+234 813 111 9994",
    "rating": 5,
    "reviews": 4,
-   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews; activity: inactive (latest Google review 6 Jan 2022, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 6 Jan 2022, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4965,11 +5563,17 @@
    "phone": "+234 703 744 6209",
    "rating": 5,
    "reviews": 3,
-   "evidence": "No website listed by google_places; Google: 5 stars from 3 reviews",
-   "outreach": [],
+   "evidence": "No website listed by google_places; Google: 5 stars from 3 reviews; activity: active (latest Google review 11 Nov 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "active",
+   "activity_note": "latest Google review 11 Nov 2026",
    "source": "google_places"
   },
   {
@@ -4985,11 +5589,11 @@
    "phone": "+234 903 235 9763",
    "rating": 3,
    "reviews": 3,
-   "evidence": "No website listed by google_places; Google: 3 stars from 3 reviews",
+   "evidence": "No website listed by google_places; Google: 3 stars from 3 reviews; activity: inactive (latest Google review 11 Jan 2026, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 11 Jan 2026, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -5005,11 +5609,11 @@
    "phone": "+234 805 937 4765",
    "rating": 3.7,
    "reviews": 3,
-   "evidence": "No website listed by google_places; Google: 3.7 stars from 3 reviews",
+   "evidence": "No website listed by google_places; Google: 3.7 stars from 3 reviews; activity: inactive (latest Google review 27 Dec 2025, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 27 Dec 2025, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -5025,11 +5629,11 @@
    "phone": "+234 913 181 4771",
    "rating": 4.3,
    "reviews": 3,
-   "evidence": "No website listed by google_places; Google: 4.3 stars from 3 reviews",
+   "evidence": "No website listed by google_places; Google: 4.3 stars from 3 reviews; activity: inactive (latest Google review 30 May 2019, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 30 May 2019, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -5045,11 +5649,11 @@
    "phone": "+234 705 747 4700",
    "rating": 5,
    "reviews": 3,
-   "evidence": "No website listed by google_places; Google: 5 stars from 3 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 3 reviews; activity: inactive (latest Google review 29 Sept 2020, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 29 Sept 2020, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -5065,11 +5669,11 @@
    "phone": "+234 816 433 0782",
    "rating": 5,
    "reviews": 3,
-   "evidence": "No website listed by google_places; Google: 5 stars from 3 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 3 reviews; activity: inactive (latest Google review 15 Apr 2026, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 15 Apr 2026, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -5085,11 +5689,17 @@
    "phone": "+234 707 106 4919",
    "rating": 5,
    "reviews": 3,
-   "evidence": "No website listed by google_places; Google: 5 stars from 3 reviews",
-   "outreach": [],
+   "evidence": "No website listed by google_places; Google: 5 stars from 3 reviews; activity: active (latest Google review 29 Oct 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "active",
+   "activity_note": "latest Google review 29 Oct 2026",
    "source": "google_places"
   },
   {
@@ -5105,11 +5715,11 @@
    "phone": "+234 816 641 0073",
    "rating": 5,
    "reviews": 3,
-   "evidence": "No website listed by google_places; Google: 5 stars from 3 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 3 reviews; activity: inactive (latest Google review 3 Jan 2025, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 3 Jan 2025, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -5125,11 +5735,17 @@
    "phone": "+234 707 710 4723",
    "rating": 5,
    "reviews": 3,
-   "evidence": "No website listed by google_places; Google: 5 stars from 3 reviews",
-   "outreach": [],
+   "evidence": "No website listed by google_places; Google: 5 stars from 3 reviews; activity: active (latest Google review 21 Jul 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "active",
+   "activity_note": "latest Google review 21 Jul 2026",
    "source": "google_places"
   },
   {
@@ -5145,11 +5761,11 @@
    "phone": "+234 906 082 0640",
    "rating": 3.7,
    "reviews": 3,
-   "evidence": "No website listed by google_places; Google: 3.7 stars from 3 reviews",
+   "evidence": "No website listed by google_places; Google: 3.7 stars from 3 reviews; activity: inactive (latest Google review 13 Oct 2022, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 13 Oct 2022, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -5165,11 +5781,17 @@
    "phone": "+234 816 439 6911",
    "rating": 4.3,
    "reviews": 3,
-   "evidence": "No website listed by google_places; Google: 4.3 stars from 3 reviews",
-   "outreach": [],
+   "evidence": "No website listed by google_places; Google: 4.3 stars from 3 reviews; activity: active (latest Google review 2 Nov 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "active",
+   "activity_note": "latest Google review 2 Nov 2026",
    "source": "google_places"
   },
   {
@@ -5185,11 +5807,11 @@
    "phone": "+234 814 714 8851",
    "rating": 4.3,
    "reviews": 3,
-   "evidence": "No website listed by google_places; Google: 4.3 stars from 3 reviews",
+   "evidence": "No website listed by google_places; Google: 4.3 stars from 3 reviews; activity: inactive (latest Google review 1 Sept 2019, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 1 Sept 2019, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -5205,11 +5827,11 @@
    "phone": "+234 805 804 2317",
    "rating": 4,
    "reviews": 3,
-   "evidence": "No website listed by google_places; Google: 4 stars from 3 reviews",
+   "evidence": "No website listed by google_places; Google: 4 stars from 3 reviews; activity: inactive (latest Google review 2 Oct 2022, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 2 Oct 2022, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -5225,11 +5847,11 @@
    "phone": "+234 803 320 6249",
    "rating": 5,
    "reviews": 3,
-   "evidence": "No website listed by google_places; Google: 5 stars from 3 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 3 reviews; activity: inactive (latest Google review 4 Jun 2022, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 4 Jun 2022, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -5245,11 +5867,11 @@
    "phone": "+234 803 590 0295",
    "rating": 5,
    "reviews": 3,
-   "evidence": "No website listed by google_places; Google: 5 stars from 3 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 3 reviews; activity: inactive (latest Google review 8 Mar 2022, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 8 Mar 2022, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -5286,6 +5908,26 @@
    "rating": 5,
    "reviews": 2,
    "evidence": "No website listed by google_places; Google: 5 stars from 2 reviews",
+   "outreach": [],
+   "replied": false,
+   "activity": null,
+   "activity_note": null,
+   "source": "google_places"
+  },
+  {
+   "id": 585,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "Beautiful and Different Skin Care",
+   "category": "skincare",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 806 070 5323",
+   "rating": 4.5,
+   "reviews": 2,
+   "evidence": "No website listed by google_places; Google: 4.5 stars from 2 reviews",
    "outreach": [],
    "replied": false,
    "activity": null,
@@ -5351,11 +5993,11 @@
    "phone": null,
    "rating": 5,
    "reviews": 2,
-   "evidence": "No website listed by google_places; Google: 5 stars from 2 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 2 reviews; activity: inactive (latest Google review 22 Nov 2022, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 22 Nov 2022, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -5611,11 +6253,11 @@
    "phone": "+234 803 528 7985",
    "rating": 5,
    "reviews": 2,
-   "evidence": "No website listed by google_places; Google: 5 stars from 2 reviews",
+   "evidence": "No website listed by google_places; Google: 5 stars from 2 reviews; activity: inactive (latest Google review 8 Sept 2025, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "inactive",
+   "activity_note": "latest Google review 8 Sept 2025, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -5659,6 +6301,26 @@
    "source": "google_places"
   },
   {
+   "id": 599,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "The Perfume Hub Nigeria",
+   "category": "perfume",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 703 465 6528",
+   "rating": 4,
+   "reviews": 2,
+   "evidence": "No website listed by google_places; Google: 4 stars from 2 reviews",
+   "outreach": [],
+   "replied": false,
+   "activity": null,
+   "activity_note": null,
+   "source": "google_places"
+  },
+  {
    "id": 243,
    "region_id": 1,
    "region": "Lagos",
@@ -5691,11 +6353,17 @@
    "phone": "+234 802 734 7632",
    "rating": 5,
    "reviews": 2,
-   "evidence": "No website listed by google_places; Google: 5 stars from 2 reviews",
-   "outreach": [],
+   "evidence": "No website listed by google_places; Google: 5 stars from 2 reviews; activity: active (latest Google review 25 Sept 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
    "replied": false,
-   "activity": null,
-   "activity_note": null,
+   "activity": "active",
+   "activity_note": "latest Google review 25 Sept 2026",
    "source": "google_places"
   },
   {
@@ -5729,6 +6397,26 @@
    "website": null,
    "website_class": "none",
    "phone": "+234 818 116 4159",
+   "rating": 5,
+   "reviews": 1,
+   "evidence": "No website listed by google_places; Google: 5 stars from 1 reviews",
+   "outreach": [],
+   "replied": false,
+   "activity": null,
+   "activity_note": null,
+   "source": "google_places"
+  },
+  {
+   "id": 604,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "Bella's Hair Extension",
+   "category": "hair extensions",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 906 891 0005",
    "rating": 5,
    "reviews": 1,
    "evidence": "No website listed by google_places; Google: 5 stars from 1 reviews",
@@ -6959,6 +7647,26 @@
    "source": "google_places"
   },
   {
+   "id": 601,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "SLIMSHADY_COLLECTION – Egyptian & Dubai Abayas | Shoes, Bags & Perfumes – Agege, Lagos",
+   "category": "perfume",
+   "score": 95,
+   "priority": "high",
+   "website": "https://www.instagram.com/slimshady_collection%20%20%20%20https://www.tiktok.com/@slimshady_collection",
+   "website_class": "social",
+   "phone": "+234 806 984 0466",
+   "rating": 5,
+   "reviews": 13,
+   "evidence": "Listed website is a social profile (instagram.com); not loaded; Google: 5 stars from 13 reviews",
+   "outreach": [],
+   "replied": false,
+   "activity": null,
+   "activity_note": null,
+   "source": "google_places"
+  },
+  {
    "id": 246,
    "region_id": 1,
    "region": "Lagos",
@@ -7245,6 +7953,26 @@
    "source": "google_places"
   },
   {
+   "id": 589,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "Dazbeauty Cosmetics",
+   "category": "skincare",
+   "score": 95,
+   "priority": "high",
+   "website": "https://www.instagram.com/dazbeauty_cosmetics/",
+   "website_class": "social",
+   "phone": "+234 803 252 9532",
+   "rating": 4.8,
+   "reviews": 4,
+   "evidence": "Listed website is a social profile (instagram.com); not loaded; Google: 4.8 stars from 4 reviews",
+   "outreach": [],
+   "replied": false,
+   "activity": null,
+   "activity_note": null,
+   "source": "google_places"
+  },
+  {
    "id": 345,
    "region_id": 1,
    "region": "Lagos",
@@ -7358,6 +8086,26 @@
    "rating": 5,
    "reviews": 3,
    "evidence": "Listed website is a social profile (instagram.com); not loaded; Google: 5 stars from 3 reviews",
+   "outreach": [],
+   "replied": false,
+   "activity": null,
+   "activity_note": null,
+   "source": "google_places"
+  },
+  {
+   "id": 593,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "BEADSBYOGE🧿| BEAD JEWELER IN LAGOS",
+   "category": "jewelry",
+   "score": 95,
+   "priority": "high",
+   "website": "https://linktr.ee/Beadsbyoge",
+   "website_class": "link_in_bio",
+   "phone": "+234 904 057 1716",
+   "rating": 5,
+   "reviews": 2,
+   "evidence": "Listed website is a link-in-bio page (linktr.ee); Not loaded: robots.txt HTTP 200, disallows /Beadsbyoge; Google: 5 stars from 2 reviews",
    "outreach": [],
    "replied": false,
    "activity": null,
@@ -7805,6 +8553,26 @@
    "source": "google_places"
   },
   {
+   "id": 591,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "D’luminary Jewelry",
+   "category": "jewelry",
+   "score": 90,
+   "priority": "high",
+   "website": "https://wa.link/0cl0kk",
+   "website_class": "messaging",
+   "phone": "+234 814 281 8746",
+   "rating": 4.9,
+   "reviews": 17,
+   "evidence": "Listed website is a chat link (wa.link); not loaded; Google: 4.9 stars from 17 reviews",
+   "outreach": [],
+   "replied": false,
+   "activity": null,
+   "activity_note": null,
+   "source": "google_places"
+  },
+  {
    "id": 8,
    "region_id": 1,
    "region": "Lagos",
@@ -7836,8 +8604,8 @@
    "website_class": "messaging",
    "phone": "+234 907 470 4223",
    "rating": 5,
-   "reviews": 7,
-   "evidence": "Listed website is a chat link (chat.whatsapp.com); not loaded; Google: 5 stars from 7 reviews",
+   "reviews": 8,
+   "evidence": "Listed website is a chat link (chat.whatsapp.com); not loaded; Google: 5 stars from 8 reviews",
    "outreach": [],
    "replied": false,
    "activity": null,
@@ -7898,6 +8666,26 @@
    "rating": 5,
    "reviews": 4,
    "evidence": "Listed website is a chat link (whatsapp.com); not loaded; Google: 5 stars from 4 reviews",
+   "outreach": [],
+   "replied": false,
+   "activity": null,
+   "activity_note": null,
+   "source": "google_places"
+  },
+  {
+   "id": 76,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "Elight Glow Skincare Lagos",
+   "category": "skincare, jewelry, perfume, bags, hair extensions, fashion",
+   "score": 90,
+   "priority": "high",
+   "website": "https://wa.me/message/UZBEBQGMLBXHD1",
+   "website_class": "messaging",
+   "phone": "+234 802 436 9335",
+   "rating": 5,
+   "reviews": 4,
+   "evidence": "Listed website is a chat link (wa.me); not loaded; Google: 5 stars from 4 reviews",
    "outreach": [],
    "replied": false,
    "activity": null,
@@ -7978,26 +8766,6 @@
    "rating": 5,
    "reviews": 2,
    "evidence": "Listed website is a chat link (chat.whatsapp.com); not loaded; Google: 5 stars from 2 reviews",
-   "outreach": [],
-   "replied": false,
-   "activity": null,
-   "activity_note": null,
-   "source": "google_places"
-  },
-  {
-   "id": 76,
-   "region_id": 1,
-   "region": "Lagos",
-   "name": "Elight Glow Skincare Lagos",
-   "category": "skincare, jewelry, perfume, bags, hair extensions, fashion",
-   "score": 90,
-   "priority": "high",
-   "website": "https://wa.me/message/UZBEBQGMLBXHD1",
-   "website_class": "messaging",
-   "phone": "+234 802 436 9335",
-   "rating": 5,
-   "reviews": 1,
-   "evidence": "Listed website is a chat link (wa.me); not loaded; Google: 5 stars from 1 reviews",
    "outreach": [],
    "replied": false,
    "activity": null,
