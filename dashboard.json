@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-25T15:38:00.136Z",
+ "generated_at": "2026-12-28T14:47:58.610Z",
  "region": {
   "city": "Lagos",
   "country": "Nigeria",
@@ -31,7 +31,7 @@
    "allowed_to_email": true,
    "keywords": null,
    "last_scouted_at": "2026-12-21T13:29:26.956Z",
-   "leads": 350
+   "leads": 358
   },
   {
    "id": 2,
@@ -52,7 +52,7 @@
     "fashion"
    ],
    "last_scouted_at": "2026-12-21T13:29:33.001Z",
-   "leads": 7
+   "leads": 8
   }
  ],
  "sender": {
@@ -70,9 +70,9 @@
   "zerobounce_calls_per_month": 100
  },
  "stats": {
-  "leads": 668,
-  "noWebsite": 281,
-  "audited": 331,
+  "leads": 686,
+  "noWebsite": 288,
+  "audited": 333,
   "failedAudits": 0,
   "failures": 103,
   "emailQueue": 13,
@@ -80,7 +80,7 @@
   "emails_sent": 0,
   "emails_waiting_approval": 0,
   "emails_approved": 0,
-  "chats_to_send": 104,
+  "chats_to_send": 108,
   "replies": 0,
   "opt_outs": 0,
   "bounces": 0
@@ -92,7 +92,7 @@
    "used": 0,
    "limit": 50
   },
-  "google_place_details": 186,
+  "google_place_details": 248,
   "zerobounce": {
    "used": 0,
    "limit": 100
@@ -100,8 +100,8 @@
  },
  "runs": {
   "weekly": {
-   "started_at": "2026-12-21T13:29:16.057Z",
-   "finished_at": "2026-12-21T13:29:33.477Z",
+   "started_at": "2026-12-28T14:47:42.792Z",
+   "finished_at": "2026-12-28T14:47:58.546Z",
    "steps": [
     {
      "step": "actions",
@@ -121,12 +121,12 @@
     {
      "step": "discover Lagos",
      "ok": true,
-     "detail": "341 found, 13 new, 0 failure(s)"
+     "detail": "357 found, 16 new, 0 failure(s)"
     },
     {
      "step": "audit Lagos",
      "ok": true,
-     "detail": "0 audited {}"
+     "detail": "2 audited {\"messaging_link\":2}"
     },
     {
      "step": "contacts Lagos",
@@ -136,12 +136,12 @@
     {
      "step": "activity Lagos",
      "ok": true,
-     "detail": "60 checked: 23 active, 37 inactive (skipped), 0 not confirmed"
+     "detail": "60 checked: 17 active, 43 inactive (skipped), 0 not confirmed"
     },
     {
      "step": "discover ireland",
      "ok": true,
-     "detail": "39 found, 2 new, 0 failure(s)"
+     "detail": "42 found, 2 new, 0 failure(s)"
     },
     {
      "step": "audit ireland",
@@ -156,12 +156,12 @@
     {
      "step": "activity ireland",
      "ok": true,
-     "detail": "5 checked: 1 active, 4 inactive (skipped), 0 not confirmed"
+     "detail": "2 checked: 1 active, 1 inactive (skipped), 0 not confirmed"
     },
     {
      "step": "draft",
      "ok": true,
-     "detail": "0 email(s), 3 WhatsApp, 1 profile DM(s), 0 phone, 2 outdated draft(s) withdrawn"
+     "detail": "0 email(s), 6 WhatsApp, 0 profile DM(s), 0 phone, 2 outdated draft(s) withdrawn"
     }
    ]
   },
@@ -246,7 +246,7 @@
    "name": "GI Plaza, Lagos Trade Fair Complex",
    "category": "jewelry",
    "score": 100,
-   "reviews": 567,
+   "reviews": 570,
    "website": null,
    "website_class": "none",
    "phone": "+234 814 612 4481",
@@ -256,7 +256,7 @@
    "issues": [
     "no_website"
    ],
-   "evidence": "No website listed by google_places; Google: 4.2 stars from 567 reviews; activity: active (latest Google review 13 Dec 2026)",
+   "evidence": "No website listed by google_places; Google: 4.2 stars from 570 reviews; activity: active (latest Google review 13 Dec 2026)",
    "status": "draft",
    "error": null,
    "created_at": "2026-11-20T12:23:57.642Z",
@@ -418,6 +418,36 @@
    "activity_note": null
   },
   {
+   "id": 180,
+   "lead_id": 684,
+   "region_id": 1,
+   "region": "Lagos",
+   "channel": "whatsapp",
+   "name": "Mona Matthews Shoe and Bag",
+   "category": "bags",
+   "score": 100,
+   "reviews": 68,
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 802 305 5212",
+   "recipient": "https://wa.me/2348023055212",
+   "subject": null,
+   "body": "Hi Mona Matthews Shoe and Bag team 👋\n\nMy name is Josiah Idowu, I'm a web developer. Your Google listing doesn't link to a website yet.\n\nI build simple online stores so customers can order and pay (card or transfer) directly, without long back-and-forth chats.\n\nCan I send you a short example of what it could look like?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 4.5 stars from 68 reviews; activity: active (latest Google review 7 Dec 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-12-28T14:47:58.541Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 7 Dec 2026"
+  },
+  {
    "id": 70,
    "lead_id": 354,
    "region_id": 1,
@@ -516,7 +546,7 @@
    "name": "AMINU GOLD 001",
    "category": "jewelry",
    "score": 100,
-   "reviews": 38,
+   "reviews": 39,
    "website": null,
    "website_class": "none",
    "phone": "+234 907 723 8821",
@@ -526,7 +556,7 @@
    "issues": [
     "no_website"
    ],
-   "evidence": "No website listed by google_places; Google: 4.9 stars from 38 reviews; activity: active (latest Google review 4 Dec 2026)",
+   "evidence": "No website listed by google_places; Google: 4.9 stars from 39 reviews; activity: active (latest Google review 4 Dec 2026)",
    "status": "draft",
    "error": null,
    "created_at": "2026-11-10T21:23:01.987Z",
@@ -806,6 +836,36 @@
    "replied": false,
    "activity": "active",
    "activity_note": "latest Google review 12 Oct 2026"
+  },
+  {
+   "id": 181,
+   "lead_id": 676,
+   "region_id": 1,
+   "region": "Lagos",
+   "channel": "whatsapp",
+   "name": "MISFUMIHAIRS AND ACCESSORIES",
+   "category": "hair extensions",
+   "score": 100,
+   "reviews": 22,
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 708 663 9521",
+   "recipient": "https://wa.me/2347086639521",
+   "subject": null,
+   "body": "Hi MISFUMIHAIRS AND ACCESSORIES team 👋\n\nMy name is Josiah Idowu, I'm a web developer. I couldn't find a website for MISFUMIHAIRS AND ACCESSORIES on your Google listing.\n\nI build simple online stores so customers can order and pay (card or transfer) directly, without long back-and-forth chats.\n\nCan I send you a short example of what it could look like?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 5 stars from 22 reviews; activity: active (latest Google review 2 Oct 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-12-28T14:47:58.542Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 2 Oct 2026"
   },
   {
    "id": 22,
@@ -1138,6 +1198,36 @@
    "activity_note": "latest Google review 12 Nov 2026"
   },
   {
+   "id": 182,
+   "lead_id": 129,
+   "region_id": 1,
+   "region": "Lagos",
+   "channel": "whatsapp",
+   "name": "The Jewelry Hut",
+   "category": "jewelry",
+   "score": 100,
+   "reviews": 14,
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 802 437 6935",
+   "recipient": "https://wa.me/2348024376935",
+   "subject": null,
+   "body": "Hello The Jewelry Hut 👋\n\nMy name is Josiah Idowu, I'm a web developer. I couldn't find a website for The Jewelry Hut on your Google listing.\n\nI help brands like yours sell online with their own website, where customers can order and pay directly.\n\nWould you be open to a quick chat about it?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 4.9 stars from 14 reviews; activity: active (latest Google review 19 Dec 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-12-28T14:47:58.543Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 19 Dec 2026"
+  },
+  {
    "id": 177,
    "lead_id": 659,
    "region_id": 1,
@@ -1186,7 +1276,7 @@
    "issues": [
     "no_website"
    ],
-   "evidence": "No website listed by google_places; Google: 4.9 stars from 12 reviews; activity: active (latest Google review 3 Aug 2026)",
+   "evidence": "No website listed by google_places; Google: 4.9 stars from 12 reviews; activity: active (latest Google review 30 Nov 2026)",
    "status": "draft",
    "error": null,
    "created_at": "2026-11-19T23:48:02.683Z",
@@ -1195,7 +1285,7 @@
    "risk_flag": null,
    "replied": false,
    "activity": "active",
-   "activity_note": "latest Google review 3 Aug 2026"
+   "activity_note": "latest Google review 30 Nov 2026"
   },
   {
    "id": 105,
@@ -1256,36 +1346,6 @@
    "replied": false,
    "activity": "active",
    "activity_note": "latest Google review 27 Oct 2026"
-  },
-  {
-   "id": 89,
-   "lead_id": 228,
-   "region_id": 1,
-   "region": "Lagos",
-   "channel": "whatsapp",
-   "name": "DUPSY LUXURY HAIR( wig\\hair vendor in lagos)",
-   "category": "hair extensions",
-   "score": 100,
-   "reviews": 11,
-   "website": null,
-   "website_class": "none",
-   "phone": "+234 806 032 9519",
-   "recipient": "https://wa.me/2348060329519",
-   "subject": null,
-   "body": "Hello DUPSY LUXURY HAIR( wig\\hair vendor in lagos) 👋\n\nMy name is Josiah Idowu, I'm a web developer. Your Google listing doesn't link to a website yet.\n\nI build simple online stores so customers can order and pay (card or transfer) directly, without long back-and-forth chats.\n\nWould you be open to a quick chat about it?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
-   "issues": [
-    "no_website"
-   ],
-   "evidence": "No website listed by google_places; Google: 4.5 stars from 11 reviews; activity: active (latest Google review 25 Jun 2026)",
-   "status": "draft",
-   "error": null,
-   "created_at": "2026-11-19T23:48:02.684Z",
-   "sent_at": null,
-   "verification_status": null,
-   "risk_flag": null,
-   "replied": false,
-   "activity": "active",
-   "activity_note": "latest Google review 25 Jun 2026"
   },
   {
    "id": 106,
@@ -1378,6 +1438,36 @@
    "activity_note": "latest Google review 31 Aug 2026"
   },
   {
+   "id": 183,
+   "lead_id": 673,
+   "region_id": 1,
+   "region": "Lagos",
+   "channel": "whatsapp",
+   "name": "Francis Tradefair Perfume Hub",
+   "category": "perfume",
+   "score": 100,
+   "reviews": 10,
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 906 366 6993",
+   "recipient": "https://wa.me/2349063666993",
+   "subject": null,
+   "body": "Hello Francis Tradefair Perfume Hub 👋\n\nMy name is Josiah Idowu, I'm a web developer. Your Google listing doesn't link to a website yet.\n\nI help brands like yours sell online with their own website, where customers can order and pay directly.\n\nCan I send you a short example of what it could look like?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 4.5 stars from 10 reviews; activity: active (latest Google review 22 Dec 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-12-28T14:47:58.544Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 22 Dec 2026"
+  },
+  {
    "id": 127,
    "lead_id": 630,
    "region_id": 1,
@@ -1426,7 +1516,7 @@
    "issues": [
     "no_website"
    ],
-   "evidence": "No website listed by google_places; Google: 5 stars from 10 reviews; activity: active (latest Google review 13 Jul 2026)",
+   "evidence": "No website listed by google_places; Google: 5 stars from 10 reviews; activity: active (latest Google review 17 Oct 2026)",
    "status": "draft",
    "error": null,
    "created_at": "2026-11-19T23:48:02.688Z",
@@ -1435,7 +1525,7 @@
    "risk_flag": null,
    "replied": false,
    "activity": "active",
-   "activity_note": "latest Google review 13 Jul 2026"
+   "activity_note": "latest Google review 17 Oct 2026"
   },
   {
    "id": 96,
@@ -1648,6 +1738,36 @@
    "activity_note": "latest Google review 23 Jul 2026"
   },
   {
+   "id": 184,
+   "lead_id": 675,
+   "region_id": 1,
+   "region": "Lagos",
+   "channel": "whatsapp",
+   "name": "Dr Scent Nigeria",
+   "category": "perfume",
+   "score": 100,
+   "reviews": 8,
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 902 102 2103",
+   "recipient": "https://wa.me/2349021022103",
+   "subject": null,
+   "body": "Hello Dr Scent Nigeria 👋\n\nMy name is Josiah Idowu, I'm a web developer. I couldn't find a website for Dr Scent Nigeria on your Google listing.\n\nI help brands like yours sell online with their own website, where customers can order and pay directly.\n\nWould you be open to a quick chat about it?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 4.5 stars from 8 reviews; activity: active (latest Google review 24 Dec 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-12-28T14:47:58.544Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 24 Dec 2026"
+  },
+  {
    "id": 110,
    "lead_id": 572,
    "region_id": 1,
@@ -1708,36 +1828,6 @@
    "activity_note": "latest Google review 18 Nov 2026"
   },
   {
-   "id": 91,
-   "lead_id": 295,
-   "region_id": 1,
-   "region": "Lagos",
-   "channel": "whatsapp",
-   "name": "ZAMANI OF LAGOS",
-   "category": "bags",
-   "score": 100,
-   "reviews": 7,
-   "website": null,
-   "website_class": "none",
-   "phone": "+234 907 710 7367",
-   "recipient": "https://wa.me/2349077107367",
-   "subject": null,
-   "body": "Hello ZAMANI OF LAGOS 👋\n\nMy name is Josiah Idowu, I'm a web developer. Your Google listing doesn't link to a website yet.\n\nI build simple online stores so customers can order and pay (card or transfer) directly, without long back-and-forth chats.\n\nWould you be open to a quick chat about it?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
-   "issues": [
-    "no_website"
-   ],
-   "evidence": "No website listed by google_places; Google: 4.7 stars from 7 reviews; activity: active (latest Google review 3 Jun 2026)",
-   "status": "draft",
-   "error": null,
-   "created_at": "2026-11-19T23:48:02.686Z",
-   "sent_at": null,
-   "verification_status": null,
-   "risk_flag": null,
-   "replied": false,
-   "activity": "active",
-   "activity_note": "latest Google review 3 Jun 2026"
-  },
-  {
    "id": 113,
    "lead_id": 35,
    "region_id": 1,
@@ -1768,6 +1858,36 @@
    "activity_note": "latest Google review 7 Aug 2026"
   },
   {
+   "id": 119,
+   "lead_id": 432,
+   "region_id": 1,
+   "region": "Lagos",
+   "channel": "whatsapp",
+   "name": "A.M.A ,GOLDEN STORE IN LAGOS",
+   "category": "jewelry",
+   "score": 100,
+   "reviews": 5,
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 703 744 6209",
+   "recipient": "https://wa.me/2347037446209",
+   "subject": null,
+   "body": "Hello A.M.A ,GOLDEN STORE IN LAGOS 👋\n\nMy name is Josiah Idowu, I'm a web developer. Your Google listing doesn't link to a website yet.\n\nI build simple online stores so customers can order and pay (card or transfer) directly, without long back-and-forth chats.\n\nWould you be open to a quick chat about it?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 5 stars from 5 reviews; activity: active (latest Google review 11 Nov 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-11-30T17:23:40.389Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 11 Nov 2026"
+  },
+  {
    "id": 114,
    "lead_id": 540,
    "region_id": 1,
@@ -1796,36 +1916,6 @@
    "replied": false,
    "activity": "active",
    "activity_note": "latest Google review 26 Oct 2026"
-  },
-  {
-   "id": 178,
-   "lead_id": 664,
-   "region_id": 1,
-   "region": "Lagos",
-   "channel": "whatsapp",
-   "name": "MUSHIN PERFUME VENDOR LAGOS",
-   "category": "perfume",
-   "score": 100,
-   "reviews": 5,
-   "website": null,
-   "website_class": "none",
-   "phone": "+234 811 263 8593",
-   "recipient": "https://wa.me/2348112638593",
-   "subject": null,
-   "body": "Hi MUSHIN PERFUME VENDOR LAGOS team 👋\n\nMy name is Josiah Idowu, I'm a web developer. Your Google listing doesn't link to a website yet.\n\nI help brands like yours sell online with their own website, where customers can order and pay directly.\n\nWould you be open to a quick chat about it?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
-   "issues": [
-    "no_website"
-   ],
-   "evidence": "No website listed by google_places; Google: 5 stars from 5 reviews; activity: active (latest Google review 21 Dec 2026)",
-   "status": "draft",
-   "error": null,
-   "created_at": "2026-12-21T13:29:33.473Z",
-   "sent_at": null,
-   "verification_status": null,
-   "risk_flag": null,
-   "replied": false,
-   "activity": "active",
-   "activity_note": "latest Google review 21 Dec 2026"
   },
   {
    "id": 115,
@@ -1918,6 +2008,66 @@
    "activity_note": "latest Google review 31 Oct 2026"
   },
   {
+   "id": 178,
+   "lead_id": 664,
+   "region_id": 1,
+   "region": "Lagos",
+   "channel": "whatsapp",
+   "name": "MUSHIN PERFUME VENDOR LAGOS",
+   "category": "perfume",
+   "score": 100,
+   "reviews": 4,
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 811 263 8593",
+   "recipient": "https://wa.me/2348112638593",
+   "subject": null,
+   "body": "Hi MUSHIN PERFUME VENDOR LAGOS team 👋\n\nMy name is Josiah Idowu, I'm a web developer. Your Google listing doesn't link to a website yet.\n\nI help brands like yours sell online with their own website, where customers can order and pay directly.\n\nWould you be open to a quick chat about it?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews; activity: active (latest Google review 21 Dec 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-12-21T13:29:33.473Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 21 Dec 2026"
+  },
+  {
+   "id": 122,
+   "lead_id": 338,
+   "region_id": 1,
+   "region": "Lagos",
+   "channel": "whatsapp",
+   "name": "RIGHT TOUCH CLOTHING | BEST FASHION DESIGN SCHOOL IN OJODU, BERGER LAGOS",
+   "category": "fashion",
+   "score": 100,
+   "reviews": 4,
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 816 439 6911",
+   "recipient": "https://wa.me/2348164396911",
+   "subject": null,
+   "body": "Hi RIGHT TOUCH CLOTHING | BEST FASHION DESIGN SCHOOL IN OJODU, BERGER LAGOS team 👋\n\nMy name is Josiah Idowu, I'm a web developer. I couldn't find a website for RIGHT TOUCH CLOTHING | BEST FASHION DESIGN SCHOOL IN OJODU, BERGER LAGOS on your Google listing.\n\nI build simple online stores so customers can order and pay (card or transfer) directly, without long back-and-forth chats.\n\nWould you be open to a quick chat about it?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 4.5 stars from 4 reviews; activity: active (latest Google review 2 Nov 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-11-30T17:23:40.390Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 2 Nov 2026"
+  },
+  {
    "id": 117,
    "lead_id": 554,
    "region_id": 1,
@@ -1976,36 +2126,6 @@
    "replied": false,
    "activity": "active",
    "activity_note": "latest Google review 15 Jul 2026"
-  },
-  {
-   "id": 119,
-   "lead_id": 432,
-   "region_id": 1,
-   "region": "Lagos",
-   "channel": "whatsapp",
-   "name": "A.M.A ,GOLDEN STORE IN LAGOS",
-   "category": "jewelry",
-   "score": 100,
-   "reviews": 3,
-   "website": null,
-   "website_class": "none",
-   "phone": "+234 703 744 6209",
-   "recipient": "https://wa.me/2347037446209",
-   "subject": null,
-   "body": "Hello A.M.A ,GOLDEN STORE IN LAGOS 👋\n\nMy name is Josiah Idowu, I'm a web developer. Your Google listing doesn't link to a website yet.\n\nI build simple online stores so customers can order and pay (card or transfer) directly, without long back-and-forth chats.\n\nWould you be open to a quick chat about it?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
-   "issues": [
-    "no_website"
-   ],
-   "evidence": "No website listed by google_places; Google: 5 stars from 3 reviews; activity: active (latest Google review 11 Nov 2026)",
-   "status": "draft",
-   "error": null,
-   "created_at": "2026-11-30T17:23:40.389Z",
-   "sent_at": null,
-   "verification_status": null,
-   "risk_flag": null,
-   "replied": false,
-   "activity": "active",
-   "activity_note": "latest Google review 11 Nov 2026"
   },
   {
    "id": 143,
@@ -2096,36 +2216,6 @@
    "replied": false,
    "activity": "active",
    "activity_note": "latest Google review 21 Jul 2026"
-  },
-  {
-   "id": 122,
-   "lead_id": 338,
-   "region_id": 1,
-   "region": "Lagos",
-   "channel": "whatsapp",
-   "name": "RIGHT TOUCH CLOTHING | BEST FASHION DESIGN SCHOOL IN OJODU, BERGER LAGOS",
-   "category": "fashion",
-   "score": 100,
-   "reviews": 3,
-   "website": null,
-   "website_class": "none",
-   "phone": "+234 816 439 6911",
-   "recipient": "https://wa.me/2348164396911",
-   "subject": null,
-   "body": "Hi RIGHT TOUCH CLOTHING | BEST FASHION DESIGN SCHOOL IN OJODU, BERGER LAGOS team 👋\n\nMy name is Josiah Idowu, I'm a web developer. I couldn't find a website for RIGHT TOUCH CLOTHING | BEST FASHION DESIGN SCHOOL IN OJODU, BERGER LAGOS on your Google listing.\n\nI build simple online stores so customers can order and pay (card or transfer) directly, without long back-and-forth chats.\n\nWould you be open to a quick chat about it?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
-   "issues": [
-    "no_website"
-   ],
-   "evidence": "No website listed by google_places; Google: 4.3 stars from 3 reviews; activity: active (latest Google review 2 Nov 2026)",
-   "status": "draft",
-   "error": null,
-   "created_at": "2026-11-30T17:23:40.390Z",
-   "sent_at": null,
-   "verification_status": null,
-   "risk_flag": null,
-   "replied": false,
-   "activity": "active",
-   "activity_note": "latest Google review 2 Nov 2026"
   },
   {
    "id": 130,
@@ -2396,6 +2486,36 @@
    "replied": false,
    "activity": "active",
    "activity_note": "latest Google review 5 Jul 2026"
+  },
+  {
+   "id": 185,
+   "lead_id": 685,
+   "region_id": 2,
+   "region": "ireland",
+   "channel": "whatsapp",
+   "name": "Sineile Boutique",
+   "category": "fashion",
+   "score": 100,
+   "reviews": 1,
+   "website": null,
+   "website_class": "none",
+   "phone": "+353 87 202 3970",
+   "recipient": "https://wa.me/353872023970",
+   "subject": null,
+   "body": "Hi Sineile Boutique team 👋\n\nMy name is Josiah Idowu, I'm a web developer. Your Google listing doesn't link to a website yet.\n\nI help brands like yours sell online with their own website, where customers can order and pay directly.\n\nCan I send you a short example of what it could look like?\n\n(If you're not interested, just reply \"no\" and I won't message again.)",
+   "issues": [
+    "no_website"
+   ],
+   "evidence": "No website listed by google_places; Google: 5 stars from 1 reviews; activity: active (latest Google review 19 Dec 2026)",
+   "status": "draft",
+   "error": null,
+   "created_at": "2026-12-28T14:47:58.545Z",
+   "sent_at": null,
+   "verification_status": null,
+   "risk_flag": null,
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 19 Dec 2026"
   },
   {
    "id": 138,
@@ -3462,8 +3582,8 @@
    "website_class": "none",
    "phone": "+234 814 612 4481",
    "rating": 4.2,
-   "reviews": 567,
-   "evidence": "No website listed by google_places; Google: 4.2 stars from 567 reviews; activity: active (latest Google review 13 Dec 2026)",
+   "reviews": 570,
+   "evidence": "No website listed by google_places; Google: 4.2 stars from 570 reviews; activity: active (latest Google review 13 Dec 2026)",
    "outreach": [
     {
      "channel": "whatsapp",
@@ -3526,6 +3646,26 @@
    "replied": false,
    "activity": null,
    "activity_note": null,
+   "source": "google_places"
+  },
+  {
+   "id": 682,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "Tunmise Natural Hair salon",
+   "category": "hair extensions",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 806 547 1986",
+   "rating": 4,
+   "reviews": 179,
+   "evidence": "No website listed by google_places; Google: 4 stars from 179 reviews; activity: inactive (latest Google review 10 Mar 2020, over 6 months ago)",
+   "outreach": [],
+   "replied": false,
+   "activity": "inactive",
+   "activity_note": "latest Google review 10 Mar 2020, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -3727,6 +3867,32 @@
    "source": "google_places"
   },
   {
+   "id": 684,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "Mona Matthews Shoe and Bag",
+   "category": "bags",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 802 305 5212",
+   "rating": 4.5,
+   "reviews": 68,
+   "evidence": "No website listed by google_places; Google: 4.5 stars from 68 reviews; activity: active (latest Google review 7 Dec 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 7 Dec 2026",
+   "source": "google_places"
+  },
+  {
    "id": 354,
    "region_id": 1,
    "region": "Lagos",
@@ -3856,8 +4022,8 @@
    "website_class": "none",
    "phone": "+234 816 658 1830",
    "rating": 4.3,
-   "reviews": 47,
-   "evidence": "No website listed by google_places; Google: 4.3 stars from 47 reviews; activity: inactive (latest Google review 4 Mar 2026, over 6 months ago)",
+   "reviews": 48,
+   "evidence": "No website listed by google_places; Google: 4.3 stars from 48 reviews; activity: inactive (latest Google review 4 Mar 2026, over 6 months ago)",
    "outreach": [],
    "replied": false,
    "activity": "inactive",
@@ -3876,8 +4042,8 @@
    "website_class": "none",
    "phone": "+234 907 723 8821",
    "rating": 4.9,
-   "reviews": 38,
-   "evidence": "No website listed by google_places; Google: 4.9 stars from 38 reviews; activity: active (latest Google review 4 Dec 2026)",
+   "reviews": 39,
+   "evidence": "No website listed by google_places; Google: 4.9 stars from 39 reviews; activity: active (latest Google review 4 Dec 2026)",
    "outreach": [
     {
      "channel": "whatsapp",
@@ -4505,6 +4671,32 @@
    "source": "google_places"
   },
   {
+   "id": 676,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "MISFUMIHAIRS AND ACCESSORIES",
+   "category": "hair extensions",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 708 663 9521",
+   "rating": 5,
+   "reviews": 22,
+   "evidence": "No website listed by google_places; Google: 5 stars from 22 reviews; activity: active (latest Google review 2 Oct 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 2 Oct 2026",
+   "source": "google_places"
+  },
+  {
    "id": 53,
    "region_id": 1,
    "region": "Lagos",
@@ -4873,11 +5065,11 @@
    "phone": null,
    "rating": 4.7,
    "reviews": 17,
-   "evidence": "No website listed by google_places; Google: 4.7 stars from 17 reviews; activity: active (latest Google review 17 Jun 2026)",
+   "evidence": "No website listed by google_places; Google: 4.7 stars from 17 reviews; activity: inactive (latest Google review 17 Jun 2026, over 6 months ago)",
    "outreach": [],
    "replied": false,
-   "activity": "active",
-   "activity_note": "latest Google review 17 Jun 2026",
+   "activity": "inactive",
+   "activity_note": "latest Google review 17 Jun 2026, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -4984,6 +5176,26 @@
    "replied": false,
    "activity": "inactive",
    "activity_note": "latest Google review 23 Aug 2022, over 6 months ago",
+   "source": "google_places"
+  },
+  {
+   "id": 681,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "Klaxhair | Lagos Hair Stylist",
+   "category": "hair extensions",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 903 993 3487",
+   "rating": 4.9,
+   "reviews": 16,
+   "evidence": "No website listed by google_places; Google: 4.9 stars from 16 reviews; activity: inactive (latest Google review 19 Jan 2021, over 6 months ago)",
+   "outreach": [],
+   "replied": false,
+   "activity": "inactive",
+   "activity_note": "latest Google review 19 Jan 2021, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -5163,11 +5375,17 @@
    "phone": "+234 802 437 6935",
    "rating": 4.9,
    "reviews": 14,
-   "evidence": "No website listed by google_places; Google: 4.9 stars from 14 reviews; activity: inactive (latest Google review 14 Jun 2025, over 6 months ago)",
-   "outreach": [],
+   "evidence": "No website listed by google_places; Google: 4.9 stars from 14 reviews; activity: active (latest Google review 19 Dec 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
    "replied": false,
-   "activity": "inactive",
-   "activity_note": "latest Google review 14 Jun 2025, over 6 months ago",
+   "activity": "active",
+   "activity_note": "latest Google review 19 Dec 2026",
    "source": "google_places"
   },
   {
@@ -5349,7 +5567,7 @@
    "phone": "+234 807 083 8324",
    "rating": 4.9,
    "reviews": 12,
-   "evidence": "No website listed by google_places; Google: 4.9 stars from 12 reviews; activity: active (latest Google review 3 Aug 2026)",
+   "evidence": "No website listed by google_places; Google: 4.9 stars from 12 reviews; activity: active (latest Google review 30 Nov 2026)",
    "outreach": [
     {
      "channel": "whatsapp",
@@ -5359,7 +5577,7 @@
    ],
    "replied": false,
    "activity": "active",
-   "activity_note": "latest Google review 3 Aug 2026",
+   "activity_note": "latest Google review 30 Nov 2026",
    "source": "google_places"
   },
   {
@@ -5547,17 +5765,11 @@
    "phone": "+234 806 032 9519",
    "rating": 4.5,
    "reviews": 11,
-   "evidence": "No website listed by google_places; Google: 4.5 stars from 11 reviews; activity: active (latest Google review 25 Jun 2026)",
-   "outreach": [
-    {
-     "channel": "whatsapp",
-     "status": "draft",
-     "sent_at": null
-    }
-   ],
+   "evidence": "No website listed by google_places; Google: 4.5 stars from 11 reviews; activity: inactive (latest Google review 25 Jun 2026, over 6 months ago)",
+   "outreach": [],
    "replied": false,
-   "activity": "active",
-   "activity_note": "latest Google review 25 Jun 2026",
+   "activity": "inactive",
+   "activity_note": "latest Google review 25 Jun 2026, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -5739,6 +5951,32 @@
    "source": "google_places"
   },
   {
+   "id": 673,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "Francis Tradefair Perfume Hub",
+   "category": "perfume",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 906 366 6993",
+   "rating": 4.5,
+   "reviews": 10,
+   "evidence": "No website listed by google_places; Google: 4.5 stars from 10 reviews; activity: active (latest Google review 22 Dec 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 22 Dec 2026",
+   "source": "google_places"
+  },
+  {
    "id": 630,
    "region_id": 1,
    "region": "Lagos",
@@ -5797,7 +6035,7 @@
    "phone": "+234 806 273 2368",
    "rating": 5,
    "reviews": 10,
-   "evidence": "No website listed by google_places; Google: 5 stars from 10 reviews; activity: active (latest Google review 13 Jul 2026)",
+   "evidence": "No website listed by google_places; Google: 5 stars from 10 reviews; activity: active (latest Google review 17 Oct 2026)",
    "outreach": [
     {
      "channel": "whatsapp",
@@ -5807,7 +6045,7 @@
    ],
    "replied": false,
    "activity": "active",
-   "activity_note": "latest Google review 13 Jul 2026",
+   "activity_note": "latest Google review 17 Oct 2026",
    "source": "google_places"
   },
   {
@@ -6150,6 +6388,32 @@
    "replied": false,
    "activity": "active",
    "activity_note": "latest Google review 23 Jul 2026",
+   "source": "google_places"
+  },
+  {
+   "id": 675,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "Dr Scent Nigeria",
+   "category": "perfume",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 902 102 2103",
+   "rating": 4.5,
+   "reviews": 8,
+   "evidence": "No website listed by google_places; Google: 4.5 stars from 8 reviews; activity: active (latest Google review 24 Dec 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 24 Dec 2026",
    "source": "google_places"
   },
   {
@@ -6617,17 +6881,11 @@
    "phone": "+234 907 710 7367",
    "rating": 4.7,
    "reviews": 7,
-   "evidence": "No website listed by google_places; Google: 4.7 stars from 7 reviews; activity: active (latest Google review 3 Jun 2026)",
-   "outreach": [
-    {
-     "channel": "whatsapp",
-     "status": "draft",
-     "sent_at": null
-    }
-   ],
+   "evidence": "No website listed by google_places; Google: 4.7 stars from 7 reviews; activity: inactive (latest Google review 3 Jun 2026, over 6 months ago)",
+   "outreach": [],
    "replied": false,
-   "activity": "active",
-   "activity_note": "latest Google review 3 Jun 2026",
+   "activity": "inactive",
+   "activity_note": "latest Google review 3 Jun 2026, over 6 months ago",
    "source": "google_places"
   },
   {
@@ -6857,6 +7115,32 @@
    "source": "google_places"
   },
   {
+   "id": 432,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "A.M.A ,GOLDEN STORE IN LAGOS",
+   "category": "jewelry",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 703 744 6209",
+   "rating": 5,
+   "reviews": 5,
+   "evidence": "No website listed by google_places; Google: 5 stars from 5 reviews; activity: active (latest Google review 11 Nov 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 11 Nov 2026",
+   "source": "google_places"
+  },
+  {
    "id": 384,
    "region_id": 1,
    "region": "Lagos",
@@ -7000,32 +7284,6 @@
    "replied": false,
    "activity": "active",
    "activity_note": "latest Google review 26 Oct 2026",
-   "source": "google_places"
-  },
-  {
-   "id": 664,
-   "region_id": 1,
-   "region": "Lagos",
-   "name": "MUSHIN PERFUME VENDOR LAGOS",
-   "category": "perfume",
-   "score": 100,
-   "priority": "high",
-   "website": null,
-   "website_class": "none",
-   "phone": "+234 811 263 8593",
-   "rating": 5,
-   "reviews": 5,
-   "evidence": "No website listed by google_places; Google: 5 stars from 5 reviews; activity: active (latest Google review 21 Dec 2026)",
-   "outreach": [
-    {
-     "channel": "whatsapp",
-     "status": "draft",
-     "sent_at": null
-    }
-   ],
-   "replied": false,
-   "activity": "active",
-   "activity_note": "latest Google review 21 Dec 2026",
    "source": "google_places"
   },
   {
@@ -7327,6 +7585,32 @@
    "source": "google_places"
   },
   {
+   "id": 664,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "MUSHIN PERFUME VENDOR LAGOS",
+   "category": "perfume",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 811 263 8593",
+   "rating": 5,
+   "reviews": 4,
+   "evidence": "No website listed by google_places; Google: 5 stars from 4 reviews; activity: active (latest Google review 21 Dec 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 21 Dec 2026",
+   "source": "google_places"
+  },
+  {
    "id": 18,
    "region_id": 1,
    "region": "Lagos",
@@ -7384,6 +7668,32 @@
    "replied": false,
    "activity": "inactive",
    "activity_note": "latest Google review 28 Feb 2022, over 6 months ago",
+   "source": "google_places"
+  },
+  {
+   "id": 338,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "RIGHT TOUCH CLOTHING | BEST FASHION DESIGN SCHOOL IN OJODU, BERGER LAGOS",
+   "category": "fashion",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+234 816 439 6911",
+   "rating": 4.5,
+   "reviews": 4,
+   "evidence": "No website listed by google_places; Google: 4.5 stars from 4 reviews; activity: active (latest Google review 2 Nov 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 2 Nov 2026",
    "source": "google_places"
   },
   {
@@ -7456,32 +7766,6 @@
    "replied": false,
    "activity": "inactive",
    "activity_note": "latest Google review 6 Jan 2022, over 6 months ago",
-   "source": "google_places"
-  },
-  {
-   "id": 432,
-   "region_id": 1,
-   "region": "Lagos",
-   "name": "A.M.A ,GOLDEN STORE IN LAGOS",
-   "category": "jewelry",
-   "score": 100,
-   "priority": "high",
-   "website": null,
-   "website_class": "none",
-   "phone": "+234 703 744 6209",
-   "rating": 5,
-   "reviews": 3,
-   "evidence": "No website listed by google_places; Google: 5 stars from 3 reviews; activity: active (latest Google review 11 Nov 2026)",
-   "outreach": [
-    {
-     "channel": "whatsapp",
-     "status": "draft",
-     "sent_at": null
-    }
-   ],
-   "replied": false,
-   "activity": "active",
-   "activity_note": "latest Google review 11 Nov 2026",
    "source": "google_places"
   },
   {
@@ -7760,32 +8044,6 @@
    "replied": false,
    "activity": "inactive",
    "activity_note": "latest Google review 13 Oct 2022, over 6 months ago",
-   "source": "google_places"
-  },
-  {
-   "id": 338,
-   "region_id": 1,
-   "region": "Lagos",
-   "name": "RIGHT TOUCH CLOTHING | BEST FASHION DESIGN SCHOOL IN OJODU, BERGER LAGOS",
-   "category": "fashion",
-   "score": 100,
-   "priority": "high",
-   "website": null,
-   "website_class": "none",
-   "phone": "+234 816 439 6911",
-   "rating": 4.3,
-   "reviews": 3,
-   "evidence": "No website listed by google_places; Google: 4.3 stars from 3 reviews; activity: active (latest Google review 2 Nov 2026)",
-   "outreach": [
-    {
-     "channel": "whatsapp",
-     "status": "draft",
-     "sent_at": null
-    }
-   ],
-   "replied": false,
-   "activity": "active",
-   "activity_note": "latest Google review 2 Nov 2026",
    "source": "google_places"
   },
   {
@@ -8900,6 +9158,32 @@
    "replied": false,
    "activity": "inactive",
    "activity_note": "latest Google review 30 Oct 2022, over 6 months ago",
+   "source": "google_places"
+  },
+  {
+   "id": 685,
+   "region_id": 2,
+   "region": "ireland",
+   "name": "Sineile Boutique",
+   "category": "fashion",
+   "score": 100,
+   "priority": "high",
+   "website": null,
+   "website_class": "none",
+   "phone": "+353 87 202 3970",
+   "rating": 5,
+   "reviews": 1,
+   "evidence": "No website listed by google_places; Google: 5 stars from 1 reviews; activity: active (latest Google review 19 Dec 2026)",
+   "outreach": [
+    {
+     "channel": "whatsapp",
+     "status": "draft",
+     "sent_at": null
+    }
+   ],
+   "replied": false,
+   "activity": "active",
+   "activity_note": "latest Google review 19 Dec 2026",
    "source": "google_places"
   },
   {
@@ -10747,6 +11031,26 @@
    "source": "google_places"
   },
   {
+   "id": 457,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "Hairbyfemi Lekki Lagos Hair studio",
+   "category": "hair extensions",
+   "score": 90,
+   "priority": "high",
+   "website": "https://wa.me/2348123219500",
+   "website_class": "messaging",
+   "phone": "+234 812 321 9500",
+   "rating": 4.8,
+   "reviews": 54,
+   "evidence": "Listed website is a chat link (wa.me); not loaded; Google: 4.8 stars from 54 reviews",
+   "outreach": [],
+   "replied": false,
+   "activity": null,
+   "activity_note": null,
+   "source": "google_places"
+  },
+  {
    "id": 362,
    "region_id": 1,
    "region": "Lagos",
@@ -10773,19 +11077,19 @@
    "source": "google_places"
   },
   {
-   "id": 457,
+   "id": 683,
    "region_id": 1,
    "region": "Lagos",
-   "name": "Hairbyfemi Lekki Lagos Hair studio",
-   "category": "hair extensions",
+   "name": "JUSTLUGGAGES",
+   "category": "bags",
    "score": 90,
    "priority": "high",
-   "website": "https://wa.me/2348123219500",
+   "website": "https://wa.link/j56y7r",
    "website_class": "messaging",
-   "phone": "+234 812 321 9500",
+   "phone": "+234 907 993 3097",
    "rating": 4.8,
-   "reviews": 53,
-   "evidence": "Listed website is a chat link (wa.me); not loaded; Google: 4.8 stars from 53 reviews",
+   "reviews": 48,
+   "evidence": "Listed website is a chat link (wa.link); not loaded; Google: 4.8 stars from 48 reviews",
    "outreach": [],
    "replied": false,
    "activity": null,
@@ -11153,6 +11457,26 @@
    "source": "google_places"
   },
   {
+   "id": 76,
+   "region_id": 1,
+   "region": "Lagos",
+   "name": "Elight Glow Skincare Lagos",
+   "category": "skincare, jewelry, perfume, bags, hair extensions, fashion",
+   "score": 90,
+   "priority": "high",
+   "website": "https://wa.me/message/UZBEBQGMLBXHD1",
+   "website_class": "messaging",
+   "phone": "+234 802 436 9335",
+   "rating": 5,
+   "reviews": 2,
+   "evidence": "Listed website is a chat link (wa.me); not loaded; Google: 5 stars from 2 reviews",
+   "outreach": [],
+   "replied": false,
+   "activity": null,
+   "activity_note": null,
+   "source": "google_places"
+  },
+  {
    "id": 570,
    "region_id": 1,
    "region": "Lagos",
@@ -11193,19 +11517,19 @@
    "source": "google_places"
   },
   {
-   "id": 76,
+   "id": 669,
    "region_id": 1,
    "region": "Lagos",
-   "name": "Elight Glow Skincare Lagos",
-   "category": "skincare, jewelry, perfume, bags, hair extensions, fashion",
+   "name": "Adore Stitches | Fashion Designer in Lagos/ Ibadan expressway",
+   "category": "fashion",
    "score": 90,
    "priority": "high",
-   "website": "https://wa.me/message/UZBEBQGMLBXHD1",
+   "website": "https://wa.link/zz22yy",
    "website_class": "messaging",
-   "phone": "+234 802 436 9335",
+   "phone": "+234 909 677 7257",
    "rating": 5,
    "reviews": 1,
-   "evidence": "Listed website is a chat link (wa.me); not loaded; Google: 5 stars from 1 reviews",
+   "evidence": "Listed website is a chat link (wa.link); not loaded; Google: 5 stars from 1 reviews",
    "outreach": [],
    "replied": false,
    "activity": null,
