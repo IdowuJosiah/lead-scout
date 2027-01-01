@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-31T16:17:46.405Z",
+ "generated_at": "2027-01-01T16:34:27.082Z",
  "region": {
   "city": "Lagos",
   "country": "Nigeria",
@@ -86,13 +86,13 @@
   "bounces": 0
  },
  "usage": {
-  "month": "2026-12",
+  "month": "2027-01",
   "verifier": "hunter",
   "hunter": {
    "used": 0,
    "limit": 50
   },
-  "google_place_details": 248,
+  "google_place_details": 0,
   "zerobounce": {
    "used": 0,
    "limit": 100
@@ -166,8 +166,8 @@
    ]
   },
   "tick": {
-   "started_at": "2026-12-31T16:17:45.183Z",
-   "finished_at": "2026-12-31T16:17:46.317Z",
+   "started_at": "2027-01-01T16:34:26.558Z",
+   "finished_at": "2027-01-01T16:34:27.029Z",
    "steps": [
     {
      "step": "actions",
